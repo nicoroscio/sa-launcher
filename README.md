@@ -1,1 +1,0 @@
-# solli-app-launcher
